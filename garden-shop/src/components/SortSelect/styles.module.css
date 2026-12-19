@@ -1,0 +1,73 @@
+.select {
+  position: relative;
+  min-width: 220px;
+}
+
+.trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--white);
+  font-size: 16px;
+  text-align: left;
+}
+
+.trigger:hover,
+.triggerOpen {
+  border-color: var(--dark);
+}
+
+.chevron {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.2s;
+}
+
+.chevronUp {
+  transform: rotate(180deg);
+}
+
+.list {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  z-index: 20;
+  width: 100%;
+  padding: 6px 0;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--white);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.option {
+  width: 100%;
+  padding: 8px 14px;
+  border: 0;
+  background: transparent;
+  color: var(--gray-text);
+  font-size: 15px;
+  text-align: left;
+}
+
+.option:hover {
+  color: var(--dark);
+  background: var(--gray-bg);
+}
+
+.optionActive {
+  color: var(--dark);
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .select {
+    min-width: 0;
+    width: 100%;
+  }
+}

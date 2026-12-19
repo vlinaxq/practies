@@ -1,0 +1,65 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 32px;
+  border-radius: var(--radius);
+  background: var(--gray-bg);
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.count {
+  margin-top: 8px;
+  font-size: 32px;
+  font-weight: 500;
+  color: var(--gray-text);
+}
+
+.total {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.totalLabel {
+  font-size: 32px;
+  font-weight: 500;
+  color: var(--gray-text);
+}
+
+.totalValue {
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.fields {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 8px 0;
+}
+
+.error {
+  font-size: 14px;
+  color: var(--error);
+}
+
+@media (max-width: 640px) {
+  .form {
+    padding: 20px;
+  }
+  .totalValue {
+    font-size: 36px;
+  }
+  .count,
+  .totalLabel {
+    font-size: 22px;
+  }
+}

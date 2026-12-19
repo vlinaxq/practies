@@ -1,0 +1,70 @@
+.checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.label {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--white);
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.icon {
+  width: 22px;
+  height: 22px;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.checkbox:hover .box {
+  border-color: var(--green);
+}
+
+.input:checked + .box {
+  background: var(--green);
+  border-color: var(--green);
+}
+
+.input:checked + .box .icon {
+  opacity: 1;
+}
+
+.input:focus-visible + .box {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+  .label {
+    font-size: 16px;
+  }
+  .box {
+    width: 28px;
+    height: 28px;
+  }
+  .icon {
+    width: 18px;
+    height: 18px;
+  }
+}

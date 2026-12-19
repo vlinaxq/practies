@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" fill="none">
+<g stroke-linecap="round"><path d="M80 300L150 60" stroke="#8a5a2b" stroke-width="10"/><path d="M135 30c18-8 32 6 26 24l-8 24c-14 4-28-2-30-14z" fill="#9aa5ab"/></g>
+<g><path d="M470 300L420 70" stroke="#8a5a2b" stroke-width="10" stroke-linecap="round"/><path d="M395 70h50M400 70v-30M420 70v-34M440 70v-30" stroke="#9aa5ab" stroke-width="8" stroke-linecap="round"/></g>
+<g><rect x="120" y="170" width="120" height="100" rx="14" fill="#7aa6c9"/><path d="M240 195l70-50" stroke="#7aa6c9" stroke-width="12" stroke-linecap="round"/><path d="M304 138l16 22" stroke="#5d89ad" stroke-width="12" stroke-linecap="round"/><path d="M130 180c-40 0-40 70 0 70" stroke="#5d89ad" stroke-width="10" fill="none" stroke-linecap="round"/><rect x="120" y="170" width="120" height="14" rx="7" fill="#5d89ad"/></g>
+<path d="M270 215h160l-18 85H288z" fill="#c96f3d"/><rect x="262" y="202" width="176" height="22" rx="6" fill="#dd8450"/>
+<g transform="translate(350 205) rotate(-70) scale(1.3)"><path d="M0 0C-26-40-18-95 0-130C18-95 26-40 0 0z" fill="#2f8a32"/><path d="M0 0V-120" stroke="#b9e6a8" stroke-opacity=".6" stroke-width="2"/></g>
+<g transform="translate(350 205) rotate(-30) scale(1.5)"><path d="M0 0C-26-40-18-95 0-130C18-95 26-40 0 0z" fill="#3da23c"/><path d="M0 0V-120" stroke="#b9e6a8" stroke-opacity=".6" stroke-width="2"/></g>
+<g transform="translate(350 205) rotate(0) scale(1.6)"><path d="M0 0C-26-40-18-95 0-130C18-95 26-40 0 0z" fill="#2a7a2d"/><path d="M0 0V-120" stroke="#b9e6a8" stroke-opacity=".6" stroke-width="2"/></g>
+<g transform="translate(350 205) rotate(35) scale(1.5)"><path d="M0 0C-26-40-18-95 0-130C18-95 26-40 0 0z" fill="#4cb148"/><path d="M0 0V-120" stroke="#b9e6a8" stroke-opacity=".6" stroke-width="2"/></g>
+<g transform="translate(350 205) rotate(70) scale(1.3)"><path d="M0 0C-26-40-18-95 0-130C18-95 26-40 0 0z" fill="#2f8a32"/><path d="M0 0V-120" stroke="#b9e6a8" stroke-opacity=".6" stroke-width="2"/></g>
+<g transform="translate(350 205) rotate(-50) scale(1.1)"><path d="M0 0C-26-40-18-95 0-130C18-95 26-40 0 0z" fill="#3da23c"/><path d="M0 0V-120" stroke="#b9e6a8" stroke-opacity=".6" stroke-width="2"/></g>
+<g transform="translate(350 205) rotate(50) scale(1.1)"><path d="M0 0C-26-40-18-95 0-130C18-95 26-40 0 0z" fill="#2a7a2d"/><path d="M0 0V-120" stroke="#b9e6a8" stroke-opacity=".6" stroke-width="2"/></g>
+</svg>

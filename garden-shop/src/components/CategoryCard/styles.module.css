@@ -1,0 +1,41 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.imageWrap {
+  overflow: hidden;
+  aspect-ratio: 1 / 1.1;
+  border-radius: var(--radius);
+  background: var(--gray-bg);
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.card:hover .image {
+  transform: scale(1.04);
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.card:hover .title {
+  color: var(--green);
+}
+
+@media (max-width: 640px) {
+  .title {
+    font-size: 16px;
+  }
+}
